@@ -38,7 +38,7 @@ You can download the latest release version of the game on the [OldUnreal's webs
 
 | UT99 Version | Architecture | Status |
 | --- | :---: | :---: |
-| **469f** — RC5, RC6 | 64-bit | ✅ Compatible |
+| **469f** — RC5, RC6, RC7 | 64-bit | ✅ Compatible |
 | **469e** — RC4, RC7, RC8, RC9, RC10, Release | 32-bit | ✅ Compatible |
 | **469d** — RC2, RC4, Release | 32-bit | ✅ Compatible |
 | **469c** — RC2, RC3, RC4, Release | 32-bit | ✅ Compatible |
